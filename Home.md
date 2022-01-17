@@ -10,7 +10,7 @@ Welcome to the husky wiki!
   * husky-common-ch
   * husky-common-gen
 * husky-communication
-  * husky-communication-ch
+  * [husky-communication-ch](https://github.com/project-husky/husky/wiki/Module:-husky-communication-ch)
   * husky-communication-gen
   * husky-communication-ppq
   * husky-communication-valueset-gen
