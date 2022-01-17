@@ -52,7 +52,7 @@ public class ChPharm1RouteBuilder extends RouteBuilder {
         // Declare the route and its processing pipeline
         from("cmpd-pharm1:path/to/cmpd/chpharm1")
             .routeId("cmpd-ch:pharm1-consumer")
-            .bean(ChPharm1Validators.chpharm1RequestValidator())
+            .process(ChPharm1Validators.chpharm1RequestValidator())
             .bean(PharmacySearchProcessor.class)
             .process(ChPharm1Validators.chpharm1ResponseValidator());
     }
