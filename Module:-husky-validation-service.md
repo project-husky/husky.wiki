@@ -12,5 +12,10 @@ if (!result.isValid()) {
   result.getErrors();
   result.getFatalErrors();
 }
- 
 ```
+
+## Schematron validation
+
+In the `org.husky.validation.service.schematron` package is implemented a Schematron validator based on the [ph-schematron](https://phax.github.io/ph-schematron/) library. Schematron definitions are stored in _.sch_ files and need to be compiled to _.xslt_ files before being used by the validator. This is a costly operation, so if a definition is often used, the better choice is to transform it manually to XSLT with the `SchematronTransformer` once, store it and use it each time. Else, the Schematron definition can be directly passed to the validator (`SchematronValidator.fromSchematronFile` and `SchematronValidator.fromSchematronContent`).
+
+
