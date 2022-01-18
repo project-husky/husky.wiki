@@ -24,7 +24,7 @@ Welcome to the husky wiki!
 * husky-emed
   * husky-emed-ch-cda
   * husky-emed-ch-cda-narrative
-  * husky-emed-ch-cda-validation
+  * [husky-emed-ch-cda-validation](https://github.com/project-husky/husky/wiki/Module:-husky-emed-ch-cda-validation)
   * husky-emed-ch-common
   * husky-emed-ch-conversion
 * husky-fhir
