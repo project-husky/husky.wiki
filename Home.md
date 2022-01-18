@@ -33,4 +33,4 @@ Welcome to the husky wiki!
     * husky-fhir-structures-ch
     * husky-fhir-structures-gen
 * husky-validation
-  * husky-validation-service
+  * [husky-validation-service](https://github.com/project-husky/husky/wiki/Module:-husky-validation-service)
