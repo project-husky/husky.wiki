@@ -2,7 +2,10 @@
 
 Welcome to the husky wiki!
 
+## Documentation
 
+* [Audit Trail and Node Authentication (ATNA)](https://github.com/project-husky/husky/wiki/ATNA)
+* [Future work](https://github.com/project-husky/husky/wiki/Future-work)
 
 ## Modules
 
