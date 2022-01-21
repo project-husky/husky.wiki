@@ -29,3 +29,5 @@ if (!result.isCompliant()) {
   log.error("The PDF file is not compliant");
 }
 ```
+
+Validation passes if the PDF document conforms to the A-1a, A1-b, A-2a, A-2b or A-2u level. It shall not be password protected.
