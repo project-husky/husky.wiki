@@ -18,7 +18,7 @@ Welcome to the husky wiki!
   * husky-communication-ppq
   * husky-communication-valueset-gen
   * husky-communication-xua
-    * husky-xua-ch-impl
+    * [husky-xua-ch-impl](https://github.com/project-husky/husky/wiki/Module:-husky-xua-ch-impl)
     * husky-xua-gen-api
     * husky-xua-gen-impl
 * husky-emed
