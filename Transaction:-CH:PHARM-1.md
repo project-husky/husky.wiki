@@ -4,6 +4,11 @@ CH:PHARM-1 is an extension of IHE PHARM-1 for the Swiss EPR environment. The spe
 
 Only the simplified request models are redefined, other models are those from IPF. The Camel components, services and WSDL are used so the Camel scheme stays `cmpd-pharm1`. The validators are customized.
 
+## Current issues
+
+- The parameter `date` becomes `created` in MHD 4.
+- The date modifier `gt` should be `ge`.
+
 ## Models
 
 ### Requests
