@@ -1,14 +1,14 @@
 # Kick-Off Meeting Workgrooup Husky (May 16th, 2022, 08:30-09:30)
 
 ## Presence:
-Anna Jungwirth (et-innovations)
-Carole Kaiser (eHealth Suisse)
-Christoph Knöpfel (IHE Suisse)
-Dmytro Rud (IPF Developer, ahdis ag)
-Martin Smock (eHealth Suisse)
-Oliver Egger (ahdis ag)
-Quentin Ligier
-Tanja Reiterer
+* Anna Jungwirth (et-innovations)
+* Carole Kaiser (eHealth Suisse)
+* Christoph Knöpfel (IHE Suisse)
+* Dmytro Rud (IPF Developer, ahdis ag)
+* Martin Smock (eHealth Suisse)
+* Oliver Egger (ahdis ag)
+* Quentin Ligier (HUG)
+* Tanja Reiterer (et-innovations)
 
 
 ## Welcome
