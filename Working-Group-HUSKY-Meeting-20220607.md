@@ -1,1 +1,7 @@
-Meeting June 7th, 2022
+# Meeting Workgroup Husky (June 7th, 2022, 08:00-09:00)
+
+## Presence:
+
+
+
+## Agenda
