@@ -13,7 +13,7 @@ If you'd like to take part of the WG Husky write an e-mail to [husky@ihe-suisse.
 ## Meetings
 
 * [May 16th, 2022 (08:30-10:00 CEST): WG Kick-Off](Working-Group-HUSKY-Meeting-20220516)
-* June 7th, 2022 (08:00-09:00 CEST)
+* [June 7th, 2022 (08:00-09:00 CEST)](Working-Group-HUSKY-Meeting-20220607)
 * July 5th, 2022 (08:00-09:00 CEST)
 * August 2nd, 2022 (08:00-09:00 CEST): Canceled due to summer break
 * September 6th, 2022 (08:00-09:00 CEST)
