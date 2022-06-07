@@ -18,6 +18,13 @@ Excused:
 
 ## Agenda:
 * Status
-* tbd.
+* Organization
 
 ## Status work
+* et-innovations: some work waiting to be pushed -> review issues
+* quentin: working on emedication (CDA --> see issues)
+* carole: work on web page, presentation for eHealth Forum is ready
+* carole/roeland: application for nommination of the X-eHealth interoperability award
+
+## Organization
+* Work Group protocols not to keep in wiki of husky. 
