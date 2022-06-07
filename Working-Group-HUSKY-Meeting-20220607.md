@@ -6,7 +6,6 @@
 ## Presence:
 * Anna Jungwirth (et-innovations)
 * Carole Kaiser (eHealth Suisse)
-* Dmytro Rud (IPF Developer, ahdis ag)
 * Quentin Ligier (HUG)
 * Tanja Reiterer (et-innovations)
 * Nikola Tanjga (ELGA)
@@ -15,6 +14,7 @@ Excused:
 * Martin Smock (eHealth Suisse)
 * Christoph Knöpfel (IHE Suisse)
 * Oliver Egger (ahdis ag)
+* Dmytro Rud (IPF Developer, ahdis ag)
 
 ## Agenda:
 * Status
