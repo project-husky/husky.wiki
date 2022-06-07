@@ -19,6 +19,7 @@ Excused:
 ## Agenda:
 * Status
 * Organization
+* Varia
 
 ## Status work
 * et-innovations: some work waiting to be pushed -> review issues
@@ -27,4 +28,9 @@ Excused:
 * carole/roeland: application for nommination of the X-eHealth interoperability award
 
 ## Organization
-* Work Group protocols not to keep in wiki of husky. switching to the wiki of the [project-husky.github.io](https://github.com/project-husky/project-husky.github.io)
+* Work Group protocols not to keep in wiki of husky. switching to the wiki of the [project-husky.github.io](https://github.com/project-husky/project-husky.github.io). 
+
+## Varia
+* ELGA: is log4j issue already solved? -> Anna
+
+next meeting july, 5th 2022.
