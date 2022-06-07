@@ -28,7 +28,8 @@ Excused:
 * carole/roeland: application for nommination of the X-eHealth interoperability award
 
 ## Organization
-* Work Group protocols not to keep in wiki of husky. switching to the wiki of the [project-husky.github.io](https://github.com/project-husky/project-husky.github.io). 
+* Work Group protocols not to keep in wiki of husky. 
+proposal to switch to the wiki of the [project-husky.github.io](https://github.com/project-husky/project-husky.github.io). Carole will check with martin if this has an influence to the build of the page.
 * ELGA and also Franz Marty (initiator eHealthConnector) are also new in the working group.
 
 ## Varia
