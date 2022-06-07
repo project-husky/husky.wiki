@@ -29,6 +29,7 @@ Excused:
 
 ## Organization
 * Work Group protocols not to keep in wiki of husky. switching to the wiki of the [project-husky.github.io](https://github.com/project-husky/project-husky.github.io). 
+* ELGA and also Franz Marty (initiator eHealthConnector) are also new in the working group.
 
 ## Varia
 * ELGA: is log4j issue already solved? -> Anna
