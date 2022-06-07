@@ -17,5 +17,7 @@ Excused:
 * Oliver Egger (ahdis ag)
 
 ## Agenda:
-* Point 1
-* Point 2
+* Status
+* tbd.
+
+## Status work
