@@ -27,4 +27,4 @@ Excused:
 * carole/roeland: application for nommination of the X-eHealth interoperability award
 
 ## Organization
-* Work Group protocols not to keep in wiki of husky. 
+* Work Group protocols not to keep in wiki of husky. switching to the wiki of the [project-husky.github.io](https://github.com/project-husky/project-husky.github.io)
