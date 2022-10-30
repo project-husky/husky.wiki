@@ -9,10 +9,14 @@ Welcome to the husky wiki!
 
 ## Modules
 
+* husky-cda
+  * husky-elga
 * husky-common
+  * husky-common-at
   * husky-common-ch
   * husky-common-gen
 * husky-communication
+  * husky-communication-at
   * [husky-communication-ch](https://github.com/project-husky/husky/wiki/Module:-husky-communication-ch)
   * husky-communication-gen
   * husky-communication-ppq
