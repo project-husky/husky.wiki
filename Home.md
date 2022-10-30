@@ -23,6 +23,9 @@ Welcome to the husky wiki!
     * husky-xua-gen-impl
 * husky-fhir
   * husky-fhir-communication
+  * husky-fhir-emed-ch
+    * husky-fhir-emed-ch-common
+    * husky-fhir-emed-ch-epr
   * husky-fhir-structures
     * husky-fhir-structures-ch
     * husky-fhir-structures-gen
