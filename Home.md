@@ -19,8 +19,9 @@ Welcome to the husky wiki!
   * husky-communication-at
   * [husky-communication-ch](https://github.com/project-husky/husky/wiki/Module:-husky-communication-ch)
   * husky-communication-gen
-  * husky-communication-ppq
-  * husky-communication-valueset-gen
+  * husky-ppq
+  * husky-valueset-gen
+  * husky-xds-mhd-conversion
   * husky-communication-xua
     * [husky-xua-ch-impl](https://github.com/project-husky/husky/wiki/Module:-husky-xua-ch-impl)
     * husky-xua-gen-api
@@ -30,6 +31,7 @@ Welcome to the husky wiki!
   * husky-fhir-emed-ch
     * husky-fhir-emed-ch-common
     * husky-fhir-emed-ch-epr
+    * husky-fhir-emed-ch-epr-narrative
   * husky-fhir-structures
     * husky-fhir-structures-ch
     * husky-fhir-structures-gen
