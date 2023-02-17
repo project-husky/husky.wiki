@@ -30,7 +30,7 @@ Welcome to the husky wiki!
   * husky-fhir-communication
   * husky-fhir-emed-ch
     * [husky-fhir-emed-ch-common](https://github.com/project-husky/husky/wiki/Module:-husky-fhir-emed-ch-common)
-    * [husky-fhir-emed-ch-epr]()
+    * [husky-fhir-emed-ch-epr](https://github.com/project-husky/husky/wiki/Module:-husky-fhir-emed-ch-epr)
     * [husky-fhir-emed-ch-epr-narrative]()
   * husky-fhir-structures
     * husky-fhir-structures-ch
