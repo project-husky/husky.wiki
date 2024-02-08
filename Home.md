@@ -26,6 +26,7 @@ Welcome to the husky wiki!
     * [husky-xua-ch-impl](https://github.com/project-husky/husky/wiki/Module:-husky-xua-ch-impl)
     * husky-xua-gen-api
     * husky-xua-gen-impl
+  * [husky-service](https://github.com/project-husky/husky/wiki/Module:-husky-service)
 * husky-fhir
   * husky-fhir-communication
   * husky-fhir-emed-ch
